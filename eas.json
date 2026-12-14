@@ -7,13 +7,13 @@
     "preview": {
       "distribution": "internal",
       "env": {
-        "EXPO_PUBLIC_API_URL": "https://5gyvxu21voa0oyxc4v4bbkq5.34.71.254.119.sslip.io"
+        "EXPO_PUBLIC_API_URL": "https://51-222-6-106.sslip.io"
       }
     },
     "production": {
       "autoIncrement": true,
       "env": {
-        "EXPO_PUBLIC_API_URL": "https://5gyvxu21voa0oyxc4v4bbkq5.34.71.254.119.sslip.io"
+        "EXPO_PUBLIC_API_URL": "https://51-222-6-106.sslip.io"
       }
     }
   },
