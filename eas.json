@@ -7,13 +7,13 @@
     "preview": {
       "distribution": "internal",
       "env": {
-        "EXPO_PUBLIC_API_URL": "https://51-222-6-106.sslip.io"
+        "EXPO_PUBLIC_API_URL": "https://goree.51-222-6-106.sslip.io"
       }
     },
     "production": {
       "autoIncrement": true,
       "env": {
-        "EXPO_PUBLIC_API_URL": "https://51-222-6-106.sslip.io"
+        "EXPO_PUBLIC_API_URL": "https://goree.51-222-6-106.sslip.io"
       }
     }
   },

@@ -8,7 +8,7 @@ jobs:
     type: update
     environment: preview
     env:
-      EXPO_PUBLIC_API_URL: https://51-222-6-106.sslip.io
+      EXPO_PUBLIC_API_URL: https://goree.51-222-6-106.sslip.io
     params:
       branch: preview
-      message: Serveur OVH 51-222-6-106.sslip.io
+      message: Serveur OVH goree.51-222-6-106.sslip.io
