@@ -1,0 +1,14 @@
+# Publie la version actuelle de l'app pour Expo Go (sans ordinateur).
+# Le lien s'ouvre ensuite sur l'iPhone dans Expo Go.
+name: Publier pour Expo Go
+
+jobs:
+  publier:
+    name: Publier la mise à jour
+    type: update
+    environment: preview
+    env:
+      EXPO_PUBLIC_API_URL: https://51-222-6-106.sslip.io
+    params:
+      branch: preview
+      message: Serveur OVH 51-222-6-106.sslip.io
